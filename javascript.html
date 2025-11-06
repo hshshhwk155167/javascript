@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Feedback Processing</title>
+</head>
+<body>
+  <h2>Feedback Processing Output:</h2>
+  <div id="output"></div>
+
+  <script>
+    var feedback = "   I loved the FOOD and the service!   ";
+
+  
+    feedback = feedback.trim();
+
+    
+    feedback = feedback.toLowerCase();
+
+    
+    feedback = feedback.replace("food", "ambience");
+
+    
+    var position = feedback.indexOf("service");
+
+    
+    var wordsArray = feedback.split(" ");
+
+    
+    console.log("Position of 'service':", position);
+    console.log("Words Array:", wordsArray);
+
+    
+    document.getElementById("output").innerHTML = 
+      "<p><strong>Processed Feedback:</strong> " + feedback + "</p>" +
+      "<p><strong>Position of 'service':</strong> " + position + "</p>" +
+      "<p><strong>Words Array:</strong> " + wordsArray.join(", ") + "</p>";
+  </script>
+</body>
+</html>
